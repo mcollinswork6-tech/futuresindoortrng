@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futures Indoor Training (F.I.T.) | Woodland, CA</title>
+  <meta
+    name="description"
+    content="Futures Indoor Training (F.I.T.) is Yolo County's newest year-round indoor baseball and athletic development facility in Woodland, CA. Book batting cages, our 60-foot bullpen, team rentals, and memberships."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Futures Indoor Training Home">
+        <svg class="brand-badge" viewBox="0 0 120 120" width="44" height="44" aria-hidden="true">
+          <circle cx="60" cy="60" r="57" fill="#ECEAE6" stroke="#141414" stroke-width="2" />
+          <!-- Top Home Plate -->
+          <polygon points="60,12 96,26 96,54 24,54 24,26" fill="#141414" />
+          <polygon points="60,17 91,29 91,51 29,51 29,29" fill="none" stroke="#B0B3B8" stroke-width="1.5" />
+          <text x="60" y="45" text-anchor="middle" fill="#B0B3B8" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">F.I.T</text>
+          <!-- Lower Baseball Diamond -->
+          <polygon points="22,63 98,63 60,108" fill="#141414" />
+          <polygon points="29,66 91,66 60,101" fill="#ECEAE6" />
+          <!-- Stitch Curves -->
+          <path d="M40,68 Q48,80 42,91" fill="none" stroke="#141414" stroke-width="2" stroke-dasharray="2.5 2.5" />
+          <path d="M80,68 Q72,80 78,91" fill="none" stroke="#141414" stroke-width="2" stroke-dasharray="2.5 2.5" />
+          <!-- Batter Silhouette -->
+          <circle cx="61" cy="74" r="3.4" fill="#141414" />
+          <path d="M51,69 L62,77 L65,86 L70,96 L65,97 L61,88 L57,96 L52,95 L57,84 L55,78 L48,72 Z" fill="#141414" />
+          <line x1="47" y1="67" x2="60" y2="75" stroke="#141414" stroke-width="2.6" stroke-linecap="round" />
+          <!-- Crimson Ribbon Banner -->
+          <polygon points="10,58 18,51 102,51 110,58 102,65 18,65" fill="#9E1B22" stroke="#141414" stroke-width="2" />
+          <text x="60" y="61" text-anchor="middle" fill="#FFFFFF" font-family="'Barlow Condensed', sans-serif" font-weight="700" font-size="8.2" letter-spacing="0.9">FUTURES INDOOR TRAINING</text>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">FUTURES INDOOR TRAINING</span>
+          <span class="brand-sub">WOODLAND, CA · F.I.T.</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#facility">Facility</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#standards">Standards</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-sm"
+        >
+          Book a Cage
+        </a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#facility" class="mobile-link">Facility</a>
+      <a href="#pricing" class="mobile-link">Pricing &amp; Memberships</a>
+      <a href="#standards" class="mobile-link">Pillars &amp; Training Code</a>
+      <a href="#visit" class="mobile-link">Location &amp; Hours</a>
+      <a
+        href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary mobile-cta"
+      >
+        Book Online on Swift
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" id="statusDot"></span>
+            <span id="statusText">OPEN DAILY · 8:00 AM – 10:00 PM · WOODLAND, CA</span>
+          </div>
+
+          <p class="eyebrow">TRAINING THE FUTURE ATHLETES</p>
+          <h1>
+            TRAIN LIKE A PRO.<br />
+            <span class="text-crimson">EVERY SEASON.</span> EVERY REP.
+          </h1>
+          <p class="hero-lead">
+            Yolo County's newest year-round indoor baseball and athletic development facility.
+            Pro-grade turf, full-length batting cages, a 60-foot pitching bullpen, and convertible
+            defense &amp; speed space—built for athletes who work with intent.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg"
+            >
+              Reserve Your Lane
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#pricing" class="btn btn-outline btn-lg">View Pricing &amp; Memberships</a>
+          </div>
+        </div>
+
+        <div class="hero-emblem-card reveal">
+          <svg class="hero-badge" viewBox="0 0 120 120" width="210" height="210" aria-label="Futures Indoor Training F.I.T. Official Emblem">
+            <circle cx="60" cy="60" r="57" fill="#ECEAE6" stroke="#9E1B22" stroke-width="2.2" />
+            <polygon points="60,12 96,26 96,54 24,54 24,26" fill="#141414" />
+            <polygon points="60,17 91,29 91,51 29,51 29,29" fill="none" stroke="#B0B3B8" stroke-width="1.5" />
+            <text x="60" y="45" text-anchor="middle" fill="#B0B3B8" font-family="'Barlow Condensed', sans-serif" font-weight="800" font-size="25" letter-spacing="1.5">F.I.T</text>
+            <polygon points="22,63 98,63 60,108" fill="#141414" />
+            <polygon points="29,66 91,66 60,101" fill="#ECEAE6" />
+            <path d="M40,68 Q48,80 42,91" fill="none" stroke="#141414" stroke-width="2" stroke-dasharray="2.5 2.5" />
+            <path d="M80,68 Q72,80 78,91" fill="none" stroke="#141414" stroke-width="2" stroke-dasharray="2.5 2.5" />
+            <circle cx="61" cy="74" r="3.4" fill="#141414" />
+            <path d="M51,69 L62,77 L65,86 L70,96 L65,97 L61,88 L57,96 L52,95 L57,84 L55,78 L48,72 Z" fill="#141414" />
+            <line x1="47" y1="67" x2="60" y2="75" stroke="#141414" stroke-width="2.6" stroke-linecap="round" />
+            <polygon points="10,58 18,51 102,51 110,58 102,65 18,65" fill="#9E1B22" stroke="#141414" stroke-width="2" />
+            <text x="60" y="61" text-anchor="middle" fill="#FFFFFF" font-family="'Barlow Condensed', sans-serif" font-weight="700" font-size="8.2" letter-spacing="0.9">FUTURES INDOOR TRAINING</text>
+          </svg>
+          <div class="emblem-meta">
+            <span>202 KENTUCKY AVE · WOODLAND, CA</span>
+            <span class="emblem-quote">"We don't just rent cages—we build future athletes."</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Metrics Bar -->
+      <div class="container">
+        <div class="stats-bar reveal">
+          <div class="stat-item">
+            <span class="stat-value">50 FT</span>
+            <span class="stat-label">Batting Cages w/ Machines</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">60 FT</span>
+            <span class="stat-label">Dedicated Pitching Bullpen</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">7 DAYS</span>
+            <span class="stat-label">Year-Round Indoor Access</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">14 + 3</span>
+            <span class="stat-label">Full Team Turf Capacity</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facility Section -->
+    <section class="section" id="facility">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">THE FACILITY</p>
+          <h2>BUILT FOR YEAR-ROUND PROGRESSION</h2>
+          <p class="section-sub">
+            Professional-grade turf, high ceilings, reinforced netting, and retractable dividers—so
+            athletes can hit, throw, defend, and sprint in a safe, weather-proof environment.
+          </p>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card reveal">
+            <div class="card-tag">CAGES #1 &amp; #2</div>
+            <h3>50' Batting Cages</h3>
+            <p>
+              Full-length hitting tunnels equipped with pitching machines, protective L-screens,
+              and reinforced suspended netting for focused solo, parent-fed, or trainer-led reps.
+            </p>
+            <ul class="card-specs">
+              <li>Pitching machine included</li>
+              <li>Adult (18+) machine operation required</li>
+              <li>30-min &amp; 1-hour flexible slots</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-tag">CAGE #3</div>
+            <h3>60' Pitching Bullpen</h3>
+            <p>
+              Dedicated full-distance pitching lane with an indoor pitching mound and crimson safety
+              padding—ideal for arm care, command work, and pre-season bullpen progression.
+            </p>
+            <ul class="card-specs">
+              <li>Full 60-foot regulation distance</li>
+              <li>Pro-grade indoor pitching mound</li>
+              <li>High-clearance indoor ceilings</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-tag tag-turf">CONVERTIBLE TURF</div>
+            <h3>Team &amp; Speed Training</h3>
+            <p>
+              Retractable dividers open the floor for full infield grounders, multi-station team
+              practices, and explosive speed-and-agility sessions for baseball and multi-sport athletes.
+            </p>
+            <ul class="card-specs">
+              <li>Up to 14 players &amp; 3 coaches</li>
+              <li>Infield defense, hitting &amp; agility</li>
+              <li>Larger groups upon inquiry</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Memberships Section -->
+    <section class="section section-alt" id="pricing">
+      <div class="container">
+        <div class="section-header pricing-header reveal">
+          <div>
+            <p class="eyebrow">TRANSPARENT RATES</p>
+            <h2>RENTALS &amp; MEMBERSHIPS</h2>
+          </div>
+
+          <div class="tab-switch" role="tablist" aria-label="Pricing options">
+            <button
+              class="tab-btn active"
+              role="tab"
+              aria-selected="true"
+              data-tab="rentals"
+            >
+              Hourly Rentals
+            </button>
+            <button
+              class="tab-btn"
+              role="tab"
+              aria-selected="false"
+              data-tab="memberships"
+            >
+              Monthly Memberships
+            </button>
+          </div>
+        </div>
+
+        <!-- Hourly Rentals Panel -->
+        <div class="pricing-panel active" id="panel-rentals" role="tabpanel">
+          <div class="cards-grid three-col">
+            <article class="price-card reveal">
+              <div class="price-top">
+                <span class="card-tag">CAGE #1 OR #2</span>
+                <h3>50' Batting Cage</h3>
+                <div class="price-amount">
+                  <span class="amount">$20</span>
+                  <span class="unit">/ 30 min</span>
+                </div>
+                <p class="price-alt">or <strong>$40</strong> for 1 full hour</p>
+              </div>
+              <ul class="price-features">
+                <li>50-foot indoor batting tunnel</li>
+                <li>Pitching machine included</li>
+                <li>Pro-grade turf &amp; L-screen setup</li>
+                <li>Instant online booking via Swift</li>
+              </ul>
+              <a
+                href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                Book Cage #1 or #2
+              </a>
+            </article>
+
+            <article class="price-card reveal">
+              <div class="price-top">
+                <span class="card-tag">CAGE #3</span>
+                <h3>60' Bullpen Lane</h3>
+                <div class="price-amount">
+                  <span class="amount">$20</span>
+                  <span class="unit">/ 30 min</span>
+                </div>
+                <p class="price-alt">or <strong>$40</strong> for 1 full hour</p>
+              </div>
+              <ul class="price-features">
+                <li>60-foot dedicated pitching lane</li>
+                <li>Indoor pitching mound included</li>
+                <li>Ideal for pitchers &amp; catchers</li>
+                <li>Instant online booking via Swift</li>
+              </ul>
+              <a
+                href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                Book Bullpen
+              </a>
+            </article>
+
+            <article class="price-card featured reveal">
+              <div class="popular-badge">TEAMS &amp; SQUADS</div>
+              <div class="price-top">
+                <span class="card-tag">FULL FACILITY</span>
+                <h3>Team Facility Rental</h3>
+                <div class="price-amount">
+                  <span class="amount">$100</span>
+                  <span class="unit">/ 1 hour</span>
+                </div>
+                <p class="price-alt">Retractable dividers open for full floor</p>
+              </div>
+              <ul class="price-features">
+                <li>Full infield, hitting &amp; pitching stations</li>
+                <li>Up to 14 players &amp; 3 coaching staff</li>
+                <li>Great for travel ball &amp; youth leagues</li>
+                <li>Custom accommodations on inquiry</li>
+              </ul>
+              <a
+                href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Book Full Facility
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Monthly Memberships Panel -->
+        <div class="pricing-panel" id="panel-memberships" role="tabpanel" hidden>
+          <div class="cards-grid two-col">
+            <article class="price-card">
+              <div class="price-top">
+                <span class="card-tag">TRAINER-LED</span>
+                <h3>Monthly Training Membership</h3>
+                <div class="price-amount">
+                  <span class="amount">$75</span>
+                  <span class="unit">/ month</span>
+                </div>
+                <p class="price-alt">3-month commitment · For use with F.I.T. trainers</p>
+              </div>
+              <ul class="price-features">
+                <li>Hire F.I.T. trainers for year-round instruction</li>
+                <li>Up to 5 one-hour training lessons per month</li>
+                <li><strong>25% discount</strong> on additional cage rentals</li>
+                <li>Structured mechanics &amp; athletic development</li>
+              </ul>
+              <a
+                href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                Join Training Membership
+              </a>
+            </article>
+
+            <article class="price-card featured">
+              <div class="popular-badge">MOST POPULAR</div>
+              <div class="price-top">
+                <span class="card-tag">DAILY ACCESS</span>
+                <h3>Premier Monthly "FIT" Membership</h3>
+                <div class="price-amount">
+                  <span class="amount">$100</span>
+                  <span class="unit">/ month</span>
+                </div>
+                <p class="price-alt">3-month minimum · Daily access 7 days a week</p>
+              </div>
+              <ul class="price-features">
+                <li>Daily facility access (up to 1 hour per day)</li>
+                <li>Extended member hours: <strong>7:00 AM – 10:00 PM</strong></li>
+                <li>Open 7 days a week, rain or shine</li>
+                <li>Adult (18+) required to feed pitching machines</li>
+              </ul>
+              <a
+                href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Join Premier Membership
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillars & Training Code -->
+    <section class="section" id="standards">
+      <div class="container">
+        <div class="standards-grid">
+          <!-- Four Pillars -->
+          <div class="reveal">
+            <p class="eyebrow">THE FOUR PILLARS</p>
+            <h2>THE F.I.T. STANDARD</h2>
+            <p class="section-sub">
+              We earn our reputation in Woodland and across Yolo County through discipline,
+              pro-grade upkeep, safety-first operations, and deep local roots.
+            </p>
+
+            <div class="pillars-list">
+              <div class="pillar-row">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h3>Discipline</h3>
+                  <p>Show up ready to work with intent and build cage habits that translate to game day.</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h3>Pro-Grade Standards</h3>
+                  <p>Turf, netting, mounds, L-screens, and machines maintained game-ready every day.</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-num">03</span>
+                <div>
+                  <h3>Safety &amp; Respect</h3>
+                  <p>Strict 18+ pitching machine operation, proper helmets, and clean tunnels after every rep.</p>
+                </div>
+              </div>
+              <div class="pillar-row">
+                <span class="pillar-num">04</span>
+                <div>
+                  <h3>Community</h3>
+                  <p>Proud home for Woodland travel ball, local families, and Woodland Cal Ripken Youth Baseball.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Training Code Card -->
+          <div class="code-card reveal">
+            <div class="code-header">
+              <span class="card-tag">HOUSE RULES</span>
+              <h3>THE F.I.T. TRAINING CODE</h3>
+              <p>Five standards every trainer, coach, athlete, and member puts into action.</p>
+            </div>
+            <ol class="code-list">
+              <li>
+                <strong>Work With Intent.</strong>
+                <span>Every rep counts—from a 30-minute cage session to full-team practice.</span>
+              </li>
+              <li>
+                <strong>Respect the Turf.</strong>
+                <span>Pick up baseballs, reset tees and L-screens, and keep seeds, gum, and food off the turf.</span>
+              </li>
+              <li>
+                <strong>Safety First, Always.</strong>
+                <span>Adults (18+) only on pitching machines; wear helmets in live cages and check netting first.</span>
+              </li>
+              <li>
+                <strong>Coach With Purpose.</strong>
+                <span>Deliver honest, athlete-first guidance that builds both mechanics and confidence.</span>
+              </li>
+              <li>
+                <strong>Represent Yolo County.</strong>
+                <span>Carry hustle, humility, and sportsmanship from our facility onto every field.</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit / Contact Section -->
+    <section class="section section-cta" id="visit">
+      <div class="container">
+        <div class="visit-card reveal">
+          <div class="visit-info">
+            <p class="eyebrow">VISIT THE FACILITY</p>
+            <h2>READY TO PUT IN THE WORK?</h2>
+            <p class="visit-sub">
+              Reserve your batting cage, 60-foot bullpen, or full-facility team block online in
+              seconds—or call us directly for team accommodations and trainer availability.
+            </p>
+
+            <div class="contact-grid">
+              <div class="contact-item">
+                <span class="contact-label">LOCATION</span>
+                <p>202 Kentucky Ave<br />Woodland, CA 95695</p>
+                <div class="contact-links">
+                  <a
+                    href="https://maps.google.com/?q=202+Kentucky+Ave,+Woodland,+CA+95695"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Directions
+                  </a>
+                  <button type="button" class="link-btn" id="copyAddressBtn">Copy Address</button>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">HOURS</span>
+                <p><strong>Regular:</strong> Mon–Sun, 8 AM – 10 PM</p>
+                <p><strong>Premier Members:</strong> 7 AM – 10 PM</p>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-label">CONTACT</span>
+                <p><a href="tel:+15308672606" class="phone-link">(530) 867-2606</a></p>
+                <div class="contact-links">
+                  <a
+                    href="https://www.facebook.com/p/Futures-Indoor-Training-FIT-61583244441672/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Facebook Page
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="visit-action">
+            <a
+              href="https://book.runswiftapp.com/facilities/futures-indoor-training"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-lg btn-full"
+            >
+              Book Online on Swift
+            </a>
+            <a href="tel:+15308672606" class="btn btn-outline btn-lg btn-full">
+              Call (530) 867-2606
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>FUTURES INDOOR TRAINING (F.I.T.)</strong>
+        <span>202 Kentucky Ave, Woodland, CA 95695 · (530) 867-2606</span>
+      </div>
+      <div class="footer-pillars">
+        DISCIPLINE • PRO-GRADE STANDARDS • SAFETY &amp; RESPECT • COMMUNITY
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="year"></span> Futures Indoor Training LLC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
